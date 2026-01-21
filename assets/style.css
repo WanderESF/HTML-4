@@ -1,0 +1,161 @@
+    /* Reset básico e Fontes */
+        body {
+            font-family: sans-serif;
+            background-color: #f6f6f6;
+            margin: 0;
+            padding: 0;
+            color: #202122;
+            display: flex;
+        }
+
+        a {
+            color: #3366cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sidebar (Barra Lateral) */
+        .sidebar {
+            width: 176px;
+            padding: 20px 15px;
+            flex-shrink: 0;
+            font-size: 0.85em;
+        }
+
+        .logo {
+            width: 135px;
+            height: 135px;
+            background-color: #e0e0e0; /* Placeholder para o logo */
+            border-radius: 50%;
+            margin: 0 auto 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #555;
+            font-weight: bold;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #c8ccd1;
+            padding-bottom: 15px;
+        }
+
+        .sidebar li {
+            margin-bottom: 5px;
+        }
+
+        /* Conteúdo Principal */
+        .main-content {
+            background-color: #ffffff;
+            border: 1px solid #a7d7f9;
+            border-right: none;
+            border-bottom: none;
+            flex-grow: 1;
+            padding: 25px;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* Cabeçalho do Artigo */
+        h1.firstHeading {
+            font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+            font-size: 1.8em;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 5px;
+            margin-top: 0;
+            font-weight: normal;
+        }
+
+        .siteSub {
+            font-size: 0.8em;
+            color: #54595d;
+            margin-bottom: 15px;
+        }
+
+        /* Corpo do Texto */
+        p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            font-size: 0.95em;
+        }
+
+        h2 {
+            font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+            font-size: 1.5em;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            font-weight: normal;
+        }
+
+        /* Infobox (Caixa de Informação à Direita) */
+        .infobox {
+            border: 1px solid #a2a9b1;
+            background-color: #f8f9fa;
+            color: black;
+            margin: 0.5em 0 0.5em 1em;
+            padding: 0.2em;
+            float: right;
+            clear: right;
+            width: 300px;
+            font-size: 88%;
+            line-height: 1.5em;
+        }
+
+        .infobox th {
+            background-color: #b0c4de; /* Cor típica de séries de TV na Wiki */
+            text-align: center;
+            padding: 5px;
+            font-size: 1.1em;
+        }
+
+        .infobox-image {
+            text-align: center;
+            padding: 10px 0;
+        }
+        
+        .infobox-image div {
+            background-color: #000;
+            color: #d00;
+            width: 250px;
+            height: 150px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: monospace;
+            font-weight: bold;
+            font-size: 1.5em;
+        }
+
+        .infobox table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .infobox td, .infobox th.header-row {
+            padding: 5px;
+            vertical-align: top;
+        }
+        
+        .infobox th.header-row {
+            background-color: #eef;
+            text-align: left;
+        }
+
+        .infobox-label {
+            font-weight: bold;
+            width: 40%;
+        }
+
+        /* Referências */
+        .references {
+            font-size: 0.85em;
+        }
